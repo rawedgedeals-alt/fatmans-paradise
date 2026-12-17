@@ -1,0 +1,7 @@
+{
+  "name": "fatmans-paradise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fatman's Paradise — static free-food offers site. No dependencies; this file exists so npm install in this folder does not climb to the studio root package.",
+  "scripts": {}
+}
